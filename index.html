@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Productos App</title>
+  <link rel="manifest" href="/manifest.json">
+<meta name="theme-color" content="#2196f3">
+<link rel="icon" href="/icons/icon-192.png" sizes="192x192">
+</head>
+<body>
+  <h1>App de Productos</h1>
+
+  <!-- LOGIN -->
+  <div id="loginForm">
+    <h2>Login</h2>
+    <input type="text" id="username" placeholder="Usuario" />
+    <input type="password" id="password" placeholder="Contraseña" />
+    <button id="loginBtn">Login</button>
+    <p>
+      ¿No tienes cuenta?
+      <a href="#" id="showRegisterLink">Regístrate aquí</a>
+    </p>
+  </div>
+
+  <!-- REGISTRO -->
+  <div id="registerForm" style="display:none;">
+    <h2>Registrarse</h2>
+    <input type="text" id="regUsername" placeholder="Usuario" />
+    <input type="password" id="regPassword" placeholder="Contraseña" />
+    <button id="registerBtn">Regístrate</button>
+    <p>
+      ¿Ya tienes cuenta?
+      <a href="#" id="showLoginLink">Volver al login</a>
+    </p>
+  </div>
+
+  <!-- PRODUCTOS -->
+  <div id="productosSection" style="display:none;">
+    <h2>Lista de productos</h2>
+    <ul id="productosList"></ul>
+
+    <!-- Formulario de añadir producto (solo admin) -->
+    <div id="adminActions" style="display:none;">
+      <h3>Añadir producto</h3>
+      <input type="text" id="prodNombre" placeholder="Nombre" />
+      <input type="number" id="prodPrecio" placeholder="Precio" />
+      <button id="addProductoBtn">Añadir</button>
+    </div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
